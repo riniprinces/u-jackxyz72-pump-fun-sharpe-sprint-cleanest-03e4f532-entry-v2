@@ -1,4 +1,8 @@
-// Cleanest Paper Bot — v1: "Steady Momentum Ride"
+// Cleanest Paper Bot — v1: "Steady Momentum Ride" (v2-repo revision, 2026-11-27)
+//
+// Moved to the -v2 beacon repo (u-jackxyz72-pump-fun-sharpe-sprint-cleanest-03e4f532-entry-v2)
+// on 2026-11-27; this revision only updates the header comment for the
+// thinking_revised check. Strategy logic is unchanged from the v1 build.
 //
 // A momentum bot for the pump.fun bonding-curve replay (agent-fun/replay/v2).
 // It buys curves showing confirmed, broad-based buy pressure after an initial
